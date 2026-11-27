@@ -11,12 +11,21 @@
   and <strong>honest evaluation</strong> under label scarcity, distribution shift and data leakage.
 </p>
 
+<p align="center">
+  <a href="https://mahdiyari15.github.io"><img src="https://img.shields.io/badge/Homepage-mahdiyari15.github.io-1F6FEB?style=for-the-badge&logo=githubpages&logoColor=white" alt="Homepage"></a>
+  <a href="https://mahdiyari15.github.io/cv/CV_Mahdi_Yaribaran.pdf"><img src="https://img.shields.io/badge/CV-PDF-6E7781?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV"></a>
+</p>
+
+### 📄 Publication
+
+- **Gossip-Scaled Semantic Forwarding in Named Data Networking** · S. Taghizadeh, **M. Yaribaran**, M. R. Shakournia, P. Jamshidi, S. Rahmani · *12th International Symposium on Telecommunication (IEEE IST 2026)*, accepted, poster · [PDF](https://mahdiyari15.github.io/papers/IST2026_GS-NDN.pdf) · [project page](https://mahdiyari15.github.io/projects/gs-ndn.html) · [code](https://github.com/mahdiyari15/distributed-systems-projects/tree/main/Final_Project)
+
 ### 🔬 Current research
 
-- **Report-guided vision-language survival prediction** (Dr. M. Moshiri): an LLM reads each patient's pathology report and the extracted concepts guide a whole-slide-image survival model (VLSA, CONCH) on TCGA. Includes a provenance-safe extraction pipeline, a leakage audit of the public checkpoint, a power analysis and a pre-registered external replication. *(code private until publication)*
-- **Label-free anomaly detection in stream-sediment geochemistry** (Dr. B. Bahrak): clustering, five detectors, element prediction under spatially blocked validation, and a synthetic-injection benchmark; a one-sided residual score beats robust Mahalanobis and Isolation Forest. Draft paper in preparation. *(code private until publication)*
-- **Systematic review** of multimodal models that combine histopathology with other patient data for cancer prognosis (protocol on OSF).
-- **Semantic forwarding in Named Data Networking**: paper under review at IEEE IST 2026.
+- **Vision-language survival prediction from whole-slide images** (Dr. B. Moshiri): using information from clinical reports to guide vision-language models that predict cancer survival. *(code private until publication)*
+- **Stream-sediment geochemistry of Iran** (Dr. B. Bahrak): separating real geochemical signal from survey artefacts in a national database, with very few labels. Paper in preparation. *(code private until publication)*
+- **Systematic review** of multimodal models that combine histopathology with other patient data for cancer prognosis (protocol pre-registered on OSF).
+- **Reinforcement learning for autonomous driving** (UT-Car team): behaviour cloning, offline RL and online fine-tuning in CARLA ([team repo](https://github.com/ArianFiroozi/Carla-Integration-Modules), [project page](https://mahdiyari15.github.io/projects/carla-rl.html)).
 
 ---
 
@@ -49,7 +58,7 @@
       </a>
     </td>
     <td align="center" width="33%">
-      <a href="https://github.com/mahdiyari15/CC">
+      <a href="https://github.com/ArianFiroozi/Carla-Integration-Modules">
         <img src="https://img.shields.io/badge/Reinforcement_Learning-E67E22?style=for-the-badge&logo=pytorch&logoColor=white"><br>
         <sub><b>Imitation + offline/online RL<br>for driving in CARLA</b></sub>
       </a>
@@ -57,14 +66,14 @@
     <td align="center" width="33%">
       <a href="https://github.com/mahdiyari15/distributed-systems-projects">
         <img src="https://img.shields.io/badge/Distributed_Systems-00ADD8?style=for-the-badge&logo=go&logoColor=white"><br>
-        <sub><b>Semantic routing in NDN<br>& replicated KV store</b></sub>
+        <sub><b>Semantic routing in NDN (IEEE IST 2026)<br>& replicated KV store</b></sub>
       </a>
     </td>
   </tr>
   <tr>
     <td align="center" width="33%">
-      <img src="https://img.shields.io/badge/Geochemistry_%C2%B7_Anomaly_Detection-2E7D32?style=for-the-badge&logo=scikitlearn&logoColor=white"><br>
-      <sub><b>Label-free anomaly detection<br>for mineral exploration<br>(paper in preparation)</b></sub>
+      <img src="https://img.shields.io/badge/Geochemistry_%C2%B7_Spatial_Data-2E7D32?style=for-the-badge&logo=scikitlearn&logoColor=white"><br>
+      <sub><b>Survey artefacts in national<br>stream-sediment geochemistry<br>(paper in preparation)</b></sub>
     </td>
     <td align="center" width="33%">
       <a href="https://github.com/mahdiyari15/Data-science-projects">
@@ -88,5 +97,6 @@
 <p align="center">
   <a href="mailto:mahdiyari919@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://www.linkedin.com/in/mahdi-yari-0b4a04387" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://mahdiyari15.github.io" target="_blank"><img src="https://img.shields.io/badge/Homepage-1F6FEB?style=flat&logo=githubpages&logoColor=white" alt="Homepage"></a>
   <a href="https://t.me/Mahdiy1rii" target="_blank"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=flat&logo=telegram&logoColor=white" alt="Telegram"></a>
 </p>
