@@ -23,7 +23,7 @@
 ### 🔬 Current research
 
 - **Vision-language survival prediction from whole-slide images** (Dr. B. Moshiri): using information from clinical reports to guide vision-language models that predict cancer survival. *(code private until publication)*
-- **Stream-sediment geochemistry of Iran** (Dr. B. Bahrak): separating real geochemical signal from survey artefacts in a national database, with very few labels. Paper in preparation. *(code private until publication)*
+- **Stream-sediment geochemistry of Iran** (Dr. B. Bahrak): label-free anomaly detection with a synthetic ground-truth benchmark on a pilot sheet, now scaled to Iran's national stream-sediment database to separate real signal from survey artefacts at map-sheet edges. First paper in preparation. *(code private until publication)*
 - **Systematic review** of multimodal models that combine histopathology with other patient data for cancer prognosis (protocol pre-registered on OSF).
 - **Reinforcement learning for autonomous driving** (UT-Car team): behaviour cloning, offline RL and online fine-tuning in CARLA ([team repo](https://github.com/ArianFiroozi/Carla-Integration-Modules), [project page](https://mahdiyari15.github.io/projects/carla-rl.html)).
 
@@ -73,7 +73,7 @@
   <tr>
     <td align="center" width="33%">
       <img src="https://img.shields.io/badge/Geochemistry_%C2%B7_Spatial_Data-2E7D32?style=for-the-badge&logo=scikitlearn&logoColor=white"><br>
-      <sub><b>Survey artefacts in national<br>stream-sediment geochemistry<br>(paper in preparation)</b></sub>
+      <sub><b>Label-free anomalies & survey<br>artefacts in national geochemistry<br>(paper in preparation)</b></sub>
     </td>
     <td align="center" width="33%">
       <a href="https://github.com/mahdiyari15/Data-science-projects">
